@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dajeong-weather.vercel.app/sitemap.xml
