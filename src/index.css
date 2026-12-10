@@ -1,0 +1,100 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@layer base {
+  html {
+    font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSystemFont,
+      'Apple SD Gothic Neo', 'Malgun Gothic', 'Segoe UI', sans-serif;
+    font-size: 16px;
+    background-color: #FFFBF5;
+    color: #1F2937;
+    scroll-behavior: smooth;
+    transition: font-size 180ms ease;
+  }
+
+  html.large-text {
+    font-size: 19px;
+  }
+
+  @media (min-width: 640px) {
+    html.large-text {
+      font-size: 20.5px;
+    }
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #FFFBF5;
+    color: #1F2937;
+    overflow-x: hidden;
+  }
+
+  button,
+  select,
+  input {
+    font-family: inherit;
+  }
+}
+
+.dajeong-card {
+  background-color: #FFFFFF;
+  border: 1px solid #F3EAE0;
+  box-shadow: 0 8px 24px -10px rgba(180, 120, 45, 0.08), 0 2px 6px -2px rgba(31, 41, 55, 0.04);
+}
+
+.dajeong-scroll::-webkit-scrollbar {
+  height: 7px;
+  width: 7px;
+}
+
+.dajeong-scroll::-webkit-scrollbar-track {
+  background: #FEF3E2;
+  border-radius: 999px;
+}
+
+.dajeong-scroll::-webkit-scrollbar-thumb {
+  background: #F5C27B;
+  border-radius: 999px;
+}
+
+.dajeong-scroll::-webkit-scrollbar-thumb:hover {
+  background: #F59E0B;
+}
+
+/* Custom Leaflet marker reset to avoid broken default PNGs */
+.dajeong-div-icon {
+  background: transparent !important;
+  border: none !important;
+}
+
+.leaflet-container {
+  font-family: 'Pretendard Variable', Pretendard, sans-serif !important;
+  z-index: 0 !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 16px !important;
+  box-shadow: 0 10px 25px -5px rgba(31, 41, 55, 0.14) !important;
+  border: 1px solid #F3EAE0 !important;
+}
+
+.leaflet-popup-content {
+  margin: 10px 14px !important;
+  color: #1F2937 !important;
+}
+
+@keyframes gentlePulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 0.92;
+  }
+}
+
+.animate-gentle-pulse {
+  animation: gentlePulse 2s ease-in-out infinite;
+}
